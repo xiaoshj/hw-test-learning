@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venu/
+
+venu/
+.pytest_cache/
+*.log
